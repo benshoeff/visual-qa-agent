@@ -1,14 +1,14 @@
 {
   "default::Nightly run": {
-    "lastRun": 1798712390463,
+    "lastRun": 1798820839164,
     "status": "pass",
     "projectId": "default",
-    "reportFile": "report-1798712390463.html"
+    "reportFile": "report-1798820839164.html"
   },
   "my-site::Nightly run website": {
-    "lastRun": 1798712609766,
+    "lastRun": 1798821046587,
     "status": "pass",
     "projectId": "my-site",
-    "reportFile": "report-1798712609766.html"
+    "reportFile": "report-1798821046587.html"
   }
 }
